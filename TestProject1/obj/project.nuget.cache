@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "qGmtHTcUhIA=",
+  "dgSpecHash": "Hmk7JYdsm/U=",
   "success": true,
-  "projectFilePath": "C:\\Users\\mparicahua\\Downloads\\p01\\WebApplication1\\TestProject1\\TestProject1.csproj",
+  "projectFilePath": "C:\\Users\\mparicahua\\Documents\\Personales\\ISUR\\RESERVA-YA GIT\\Reserva-ya\\TestProject1\\TestProject1.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\mparicahua\\.nuget\\packages\\castle.core\\5.2.1\\castle.core.5.2.1.nupkg.sha512",
     "C:\\Users\\mparicahua\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
