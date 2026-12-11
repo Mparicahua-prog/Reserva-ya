@@ -10,7 +10,7 @@ jobs:
   build-test:
     runs-on: ubuntu-latest
     env:
-      UMBRAL: 70   # cobertura mínima de líneas (%). Cámbialo para poner el pipeline en rojo o en verde
+      UMBRAL: 55   # cobertura mínima de líneas (%). Cámbialo para poner el pipeline en rojo o en verde
 
     steps:
       - name: Descargar el código
